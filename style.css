@@ -1,0 +1,26 @@
+:root {
+  --bg: #f8f9fa;
+  --card-bg: #ffffff;
+  --text: #212529;
+  --primary: #0d6efd;
+  --primary-hover: #0b5ed7;
+  --shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+.header { text-align: center; padding: 2rem 1rem; background: var(--card-bg); box-shadow: var(--shadow); }
+.header h1 { margin-bottom: 0.5rem; }
+.header p { color: #6c757d; font-size: 0.9rem; }
+.container { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1.5rem; margin-bottom: 2rem; }
+.gallery-item { background: var(--card-bg); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: transform 0.2s; }
+.gallery-item:hover { transform: translateY(-4px); }
+.gallery-item img { width: 100%; height: 200px; object-fit: cover; display: block; }
+.gallery-item .caption { padding: 1rem; font-size: 0.9rem; color: #495057; }
+.actions { text-align: center; padding: 2rem 0; }
+.btn { padding: 0.75rem 1.5rem; border: none; border-radius: 8px; font-size: 1rem; cursor: pointer; transition: background 0.2s; }
+.btn-primary { background: var(--primary); color: white; }
+.btn-primary:hover { background: var(--primary-hover); }
+.btn:disabled { background: #6c757d; cursor: not-allowed; }
+.status-log { margin-top: 1rem; padding: 1rem; background: #e9ecef; border-radius: 8px; min-height: 40px; font-family: monospace; font-size: 0.85rem; color: #333; }
+.status-log.success { background: #d1e7dd; color: #0f5132; }

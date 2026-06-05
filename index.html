@@ -4,28 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>简易图片画廊</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>🖼️ 简易画廊</h1>
-    <p>点击任意图片查看大图预览</p>
+  <header class="header">
+    <h1>🖼️ 简易画廊节点</h1>
+    <p>基于需求生成的可交付产出 | 版本: v1.0.0</p>
   </header>
-  <main class="gallery-container">
-    <div class="gallery-grid" id="gallery">
-      <div class="gallery-item" data-src="https://placehold.co/800x600/2563eb/ffffff?text=风景+1"><img src="https://placehold.co/400x300/2563eb/ffffff?text=风景+1" alt="风景 1"></div>
-      <div class="gallery-item" data-src="https://placehold.co/800x600/16a34a/ffffff?text=自然+2"><img src="https://placehold.co/400x300/16a34a/ffffff?text=自然+2" alt="自然 2"></div>
-      <div class="gallery-item" data-src="https://placehold.co/800x600/dc2626/ffffff?text=建筑+3"><img src="https://placehold.co/400x300/dc2626/ffffff?text=建筑+3" alt="建筑 3"></div>
-      <div class="gallery-item" data-src="https://placehold.co/800x600/9333ea/ffffff?text=艺术+4"><img src="https://placehold.co/400x300/9333ea/ffffff?text=艺术+4" alt="艺术 4"></div>
-      <div class="gallery-item" data-src="https://placehold.co/800x600/ea580c/ffffff?text=生活+5"><img src="https://placehold.co/400x300/ea580c/ffffff?text=生活+5" alt="生活 5"></div>
-      <div class="gallery-item" data-src="https://placehold.co/800x600/0891b2/ffffff?text=科技+6"><img src="https://placehold.co/400x300/0891b2/ffffff?text=科技+6" alt="科技 6"></div>
+  <main class="container">
+    <div class="gallery" id="gallery"></div>
+    <div class="actions">
+      <button id="archiveBtn" class="btn btn-primary">📦 归档到文件管理</button>
+      <div id="statusLog" class="status-log"></div>
     </div>
   </main>
-  <div class="lightbox" id="lightbox">
-    <span class="close-btn" id="closeBtn">&times;</span>
-    <img class="lightbox-img" id="lightboxImg" src="" alt="大图预览">
-    <div class="lightbox-caption" id="lightboxCaption"></div>
-  </div>
-  <script src="js/main.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
